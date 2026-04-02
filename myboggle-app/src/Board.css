@@ -1,0 +1,27 @@
+.Board-div {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+}
+
+/* Force every Tile to be a specific size square */
+.Tile-paper {
+  width: 80px !important;
+  height: 80px !important;
+  
+  /* Centers the letter inside the box */
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  
+  /* Text Styling */
+  font-size: 2.5rem !important;
+  font-weight: bold !important;
+  text-transform: uppercase;
+  
+  /* Box Styling */
+  background-color: white !important;
+  color: #333 !important;
+  border: 2px solid #ddd !important;
+  border-radius: 8px !important;
+}

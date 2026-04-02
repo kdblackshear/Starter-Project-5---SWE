@@ -1,0 +1,16 @@
+.Found-solutions-list {
+  text-align: center;
+  margin: 25pt;
+  color: white;
+}
+
+.Found-solutions-list ul {
+  list-style-type: none;
+  color: white;
+}
+
+.Found-solutions-list li {
+  font-size: 14pt;
+  line-height: 20pt;
+  color: white;
+}
